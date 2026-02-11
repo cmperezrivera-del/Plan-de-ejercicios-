@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Plan de Ejercicios – Radiculopatía S1 (Izquierda)</title>
+  <style>
+    :root { --max: 980px; --pad: 16px; --b:#e6e6e6; --t:#111; --m:#555; --bg:#fafafa; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin:0; color:var(--t); background:var(--bg); }
+    header { background:#fff; border-bottom:1px solid var(--b); }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 18px var(--pad); }
+    h1 { font-size: 1.35rem; margin: 0 0 6px 0; }
+    .sub { color:var(--m); margin:0; }
+    .card { background:#fff; border:1px solid var(--b); border-radius:14px; padding:16px; margin: 14px 0; box-shadow: 0 1px 0 rgba(0,0,0,.03); }
+    h2 { font-size: 1.05rem; margin: 0 0 10px 0; }
+    h3 { font-size: .98rem; margin: 14px 0 8px 0; }
+    p, li { line-height: 1.45; }
+    ul { margin: 10px 0 0 20px; }
+    .grid { display:grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .pill { display:inline-block; font-size:.85rem; padding:4px 10px; border:1px solid var(--b); border-radius:999px; background:#fff; margin: 6px 6px 0 0; color:var(--m); }
+    .btnrow { display:flex; gap:10px; flex-wrap:wrap; margin-top: 10px; }
+    button, a.btn { cursor:pointer; border:1px solid var(--b); background:#fff; border-radius:10px; padding:10px 12px; font-weight:600; text-decoration:none; color:#111; }
+    button:hover, a.btn:hover { background:#f3f3f3; }
+    .muted { color:var(--m); }
+    .note { font-size:.92rem; }
+    table { width:100%; border-collapse: collapse; overflow:hidden; border-radius: 12px; }
+    th, td { border:1px solid var(--b); padding:10px; vertical-align:top; }
+    th { background:#f3f3f3; text-align:left; }
+    details { border:1px solid var(--b); border-radius: 12px; padding: 10px 12px; background:#fff; }
+    summary { font-weight:700; cursor:pointer; }
+    .alert { border-left: 5px solid #d32f2f; background:#fff5f5; }
+    .ok { border-left: 5px solid #2e7d32; background:#f4fff6; }
+    .footer { color:var(--m); font-size:.85rem; }
+    .tag { font-weight:700; }
+    .small { font-size:.9rem; }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="wrap">
+    <h1>Plan de Ejercicios – Radiculopatía S1 (Izquierda)</h1>
+    <p class="sub">Objetivo: reducir dolor matutino, mejorar movilidad lumbar y mantener fuerza de pantorrilla. Plan conservador.</p>
+
+    <div class="btnrow">
+      <button onclick="window.print()">Imprimir / Guardar como PDF</button>
+      <a class="btn" href="#ejercicios">Ir a ejercicios</a>
+      <a class="btn" href="#visual">Ver ejemplos (videos)</a>
+      <a class="btn" href="#seguimiento">Seguimiento semanal</a>
+    </div>
+
+    <div>
+      <span class="pill">Dolor matutino 6/10</span>
+      <span class="pill">Mejora al caminar</span>
+      <span class="pill">S1 izquierda</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card ok">
+    <h2>Reglas rápidas</h2>
+    <ul>
+      <li><span class="tag">Sí:</span> caminar diario, movimientos suaves, constancia.</li>
+      <li><span class="tag">No:</span> levantar peso, flexiones repetidas hacia adelante, ejercicios “a lo bruto”, reposo absoluto.</li>
+      <li>Si un ejercicio hace que el dolor <b>baje más hacia la pierna</b> (se “periferice”), <b>detener ese ejercicio</b>.</li>
+    </ul>
+  </section>
+
+  <section class="card" id="ejercicios">
+    <h2>1) Rutina al despertar (antes de levantarse)</h2>
+    <table>
+      <thead>
+        <tr><th>Ejercicio</th><th>Cómo hacerlo</th><th>Dosis</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Flexión suave de rodillas</b></td>
+          <td>Acostado boca arriba, doble y estire ambas rodillas lentamente.</td>
+          <td>10 repeticiones</td>
+        </tr>
+        <tr>
+          <td><b>Rodillas al pecho (suave)</b></td>
+          <td>Lleve ambas rodillas hacia el pecho sin forzar. Respire normal.</td>
+          <td>5 repeticiones, 5 segundos cada una</td>
+        </tr>
+        <tr>
+          <td><b>Levantarse de lado</b></td>
+          <td>Gire hacia un lado, saque piernas, empújese con brazos. Evite incorporarse hacia adelante directo.</td>
+          <td>1 vez</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="muted note">Meta: levantarse con menos “jalón” del nervio y menos dolor inicial.</p>
+  </section>
+
+  <section class="card">
+    <h2>2) Ejercicios principales (1–2 veces al día)</h2>
+
+    <div class="grid">
+      <div class="card" style="margin:0;">
+        <h3>A. Extensión lumbar (tipo McKenzie – “apoyado en codos”)</h3>
+        <p class="muted">Suele ayudar cuando el dolor mejora con movimiento.</p>
+        <ul>
+          <li>Boca abajo.</li>
+          <li>Apóyese en codos (posición “esfinge”).</li>
+          <li>Respire y mantenga relajado el cuerpo.</li>
+        </ul>
+        <p><b>Dosis:</b> 5 repeticiones de 15–20 segundos.</p>
+        <details>
+          <summary>✅ Señal buena / ❌ señal mala</summary>
+          <p class="small"><b>Buena:</b> el dolor baja en intensidad o se concentra más en espalda/nalga (se “centraliza”).</p>
+          <p class="small"><b>Mala:</b> el dolor baja más por la pierna hacia pantorrilla/pie. Si pasa, detenga y consulte.</p>
+        </details>
+      </div>
+
+      <div class="card" style="margin:0;">
+        <h3>B. Elevación de talones (pantorrilla / S1)</h3>
+        <p class="muted">Mantiene fuerza funcional con bajo riesgo.</p>
+        <ul>
+          <li>De pie, agarrado a una silla o pared.</li>
+          <li>Suba en puntas, mantenga, baje lento.</li>
+        </ul>
+        <p><b>Dosis:</b> 2 series × 10 repeticiones (mantenga 3 segundos arriba).</p>
+        <p class="muted note">Si es fácil: añada 1 serie o sostenga 5 segundos.</p>
+      </div>
+
+      <div class="card" style="margin:0;">
+        <h3>C. Estiramiento de pantorrilla (suave)</h3>
+        <p class="muted">Para la sensación de “tensión” en pantorrilla.</p>
+        <ul>
+          <li>Frente a una pared.</li>
+          <li>Pierna izquierda atrás, talón pegado al piso.</li>
+          <li>Primero rodilla trasera estirada; luego ligeramente doblada.</li>
+        </ul>
+        <p><b>Dosis:</b> 3 repeticiones × 20 segundos (sin rebotes).</p>
+      </div>
+
+      <div class="card" style="margin:0;">
+        <h3>D. Caminata diaria (parte del tratamiento)</h3>
+        <ul>
+          <li>Terreno plano.</li>
+          <li>Ritmo cómodo.</li>
+          <li>Si mejora caminando, continúe.</li>
+        </ul>
+        <p><b>Dosis:</b> 15–25 minutos diarios.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="visual">
+    <h2>Ejemplos visuales (videos)</h2>
+    <p class="muted note">Abra los enlaces para ver la técnica. Use el que sea más claro para la persona.</p>
+    <ul>
+      <li><b>Extensión McKenzie / “prone on elbows”:</b>
+        <a href="https://www.youtube.com/results?search_query=prone+on+elbows+mckenzie+extension" target="_blank" rel="noopener">YouTube</a>
+      </li>
+      <li><b>Heel raises (elevación de talones) con silla:</b>
+        <a href="https://www.youtube.com/results?search_query=standing+heel+raises+holding+chair+senior" target="_blank" rel="noopener">YouTube</a>
+      </li>
+      <li><b>Calf stretch (estiramiento de pantorrilla) en pared:</b>
+        <a href="https://www.youtube.com/results?search_query=calf+stretch+against+wall+physical+therapy" target="_blank" rel="noopener">YouTube</a>
+      </li>
+    </ul>
+    <details>
+      <summary>Quiero 3 links específicos (no búsqueda)</summary>
+      <p class="muted note">Dime si los quieres en español o inglés y te pongo 3 enlaces exactos.</p>
+    </details>
+  </section>
+
+  <section class="card" id="seguimiento">
+    <h2>Seguimiento semanal (5 minutos)</h2>
+    <table>
+      <thead>
+        <tr><th>Prueba</th><th>Cómo</th><th>Registrar</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Ponerse en puntas (izquierda)</b></td>
+          <td>Con apoyo cerca, sostener 3–5 segundos.</td>
+          <td>¿Sí / No? ¿Temblor? ¿Fatiga?</td>
+        </tr>
+        <tr>
+          <td><b>Dolor mañanero</b></td>
+          <td>Escala 0–10 al levantarse.</td>
+          <td>Número</td>
+        </tr>
+        <tr>
+          <td><b>Caminata 10 min</b></td>
+          <td>Plano, ritmo cómodo.</td>
+          <td>¿Mejora / Igual / Empeora?</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card alert">
+    <h2>Alerta: ir a urgencias si ocurre</h2>
+    <ul>
+      <li>Debilidad que progresa rápido o incapacidad nueva para ponerse en puntas.</li>
+      <li>Caídas por falla de la pierna.</li>
+      <li>Pérdida de control urinario o fecal.</li>
+      <li>Adormecimiento en zona genital (“anestesia en silla”).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Nota práctica</h2>
+    <p class="muted">
+      Si la debilidad está aumentando con el paso de las semanas, esto típicamente amerita una <b>MRI lumbar</b>
+      (en semanas, no meses) para definir si hay hernia/estenosis y si hace falta manejo intervencional además de terapia.
+    </p>
+  </section>
+
+  <p class="footer">
+    Material educativo. No sustituye evaluación médica presencial. Si hay empeoramiento neurológico, consulte de inmediato.
+  </p>
+
+</main>
+</body>
+</html>
